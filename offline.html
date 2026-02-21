@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Offline Experience - Ekta Multipurpose Cooperative</title>
+    <!-- Bootstrap CSS (Cached) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons (Cached) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary: #077A85;
+            --primary-dark: #065A63;
+            --secondary: #E08A2E;
+            --text-dark: #1A2B3C;
+            --bg-light: #F0F4F8;
+            --white: #FFFFFF;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            font-family: 'Poppins', 'Mukta', sans-serif;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .offline-hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-img {
+            max-width: 90px;
+            background: white;
+            padding: 5px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .offline-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .hero-title {
+            font-weight: 800;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .btn-reconnect {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(224, 138, 46, 0.4);
+        }
+
+        .btn-reconnect:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(224, 138, 46, 0.5);
+            color: white;
+        }
+
+        /* Content Sections */
+        .content-container {
+            max-width: 800px;
+            margin: -30px auto 40px;
+            padding: 0 20px;
+        }
+
+        .info-card {
+            background: var(--white);
+            border-radius: 24px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+        }
+
+        .card-title {
+            color: var(--primary);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 10px;
+        }
+
+        .card-title i {
+            font-size: 1.5rem;
+        }
+
+        /* Schemes Grid */
+        .scheme-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .scheme-item {
+            background: var(--bg-light);
+            padding: 15px;
+            border-radius: 12px;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .scheme-item h6 {
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: var(--text-dark);
+        }
+
+        .scheme-item p {
+            font-size: 13px;
+            margin-bottom: 0;
+            color: #666;
+        }
+
+        /* Contact Bar */
+        .contact-bar {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .contact-item {
+            text-align: center;
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .contact-item i {
+            font-size: 1.8rem;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .contact-item span {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Navigation Tabs (Static) */
+        .nav-tabs-static {
+            display: flex;
+            background: white;
+            padding: 10px;
+            border-radius: 50px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-link-static {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 14px;
+            color: #666;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link-static.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Language Toggle */
+        .lang-float {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+        }
+
+        .lang-btn {
+            background: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: var(--primary);
+        }
+
+        [lang="ne"] {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="lang-float">
+        <button class="lang-btn" onclick="toggleLang()">
+            <span class="en-text">नेपाली</span>
+            <span class="ne-text">EN</span>
+        </button>
+    </div>
+
+    <!-- Hero -->
+    <section class="offline-hero">
+        <img src="uploads/logo.jpg" alt="Ekta Logo" class="logo-img">
+        <div class="offline-badge">
+            <i class="bi bi-wifi-off"></i>
+            <span class="en-text">You are Offline</span>
+            <span class="ne-text">तपाईं अफलाइन हुनुहुन्छ</span>
+        </div>
+        <h1 class="hero-title">
+            <span class="en-text">Ekta Cooperative</span>
+            <span class="ne-text">एकता सहकारी</span>
+        </h1>
+        <p class="px-3">
+            <span class="en-text">We've saved some useful info for you while you're offline.</span>
+            <span class="ne-text">तपाईं अफलाइन हुँदाको लागि हामीले केही उपयोगी जानकारीहरू सुरक्षित गरेका छौं।</span>
+        </p>
+        <button onclick="window.location.reload()" class="btn btn-reconnect">
+            <i class="bi bi-arrow-clockwise me-2"></i>
+            <span class="en-text">Try Reconnect</span>
+            <span class="ne-text">पुनः प्रयास गर्नुहोस्</span>
+        </button>
+    </section>
+
+    <div class="content-container">
+
+        <!-- About Section -->
+        <div class="info-card">
+            <h5 class="card-title">
+                <i class="bi bi-info-circle-fill"></i>
+                <span class="en-text">About Our Cooperative</span>
+                <span class="ne-text">सहकारीको बारेमा</span>
+            </h5>
+            <p>
+                <span class="en-text">Ekta Multipurpose Cooperative Ltd. is a trusted financial institution located in
+                    Prasauni-5, Bara, Nepal. Established in 2080 BS, we specialize in member-focused savings and credit
+                    services using modern CBS technology.</span>
+                <span class="ne-text">एकता बहुउद्देश्यीय सहकारी संस्था लि. प्रसौनी-५, बारामा अवस्थित एक विश्वसनीय
+                    वित्तीय संस्था हो। वि.सं. २०८० मा स्थापना भएको यस संस्थाले आधुनिक CBS प्रविधि प्रयोग गरी
+                    सदस्य-केन्द्रित बचत तथा ऋण सेवाहरू प्रदान गर्दै आइरहेको छ।</span>
+            </p>
+            <div class="row g-2 mt-2">
+                <div class="col-6">
+                    <div class="scheme-item" style="border-left-color: var(--primary);">
+                        <h6 class="en-text">Secure</h6>
+                        <h6 class="ne-text">सुरक्षित</h6>
+                        <p class="en-text">Modern CBS System</p>
+                        <p class="ne-text">आधुनिक CBS प्रणाली</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="scheme-item" style="border-left-color: var(--primary);">
+                        <h6 class="en-text">Digital</h6>
+                        <h6 class="ne-text">डिजिटल</h6>
+                        <p class="en-text">Mobile Banking</p>
+                        <p class="ne-text">मोबाइल बैंकिङ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Special Offers Section -->
+        <div class="info-card">
+            <h5 class="card-title">
+                <i class="bi bi-star-fill"></i>
+                <span class="en-text">Special Saving Schemes</span>
+                <span class="ne-text">विशेष बचत योजनाहरू</span>
+            </h5>
+            <div class="scheme-grid">
+                <div class="scheme-item">
+                    <h6 class="en-text">Dhanbarsha Scheme (60 Months)</h6>
+                    <h6 class="ne-text">धनबर्षा मासिक बचत (६० महिना)</h6>
+                    <p class="en-text">Save monthly and get high returns (10% interest) after 5 years.</p>
+                    <p class="ne-text">मासिक रुपमा जम्मा गर्नुहोस् र ५ वर्षपछि उच्च प्रतिफल (१०%) प्राप्त गर्नुहोस्।</p>
+                </div>
+                <div class="scheme-item" style="border-left-color: #E74C3C;">
+                    <h6 class="en-text">Shramjewi Double (110 Months)</h6>
+                    <h6 class="ne-text">श्रमजीवी डबल बचत (११० महिना)</h6>
+                    <p class="en-text">Double your savings in 110 months with a massive 13% rate.</p>
+                    <p class="ne-text">११० महिनामा आफ्नो बचतलाई डबल बनाउनुहोस् (१३% ब्याज दर)।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="info-card">
+            <h5 class="card-title">
+                <i class="bi bi-telephone-outbound-fill"></i>
+                <span class="en-text">Contact Support</span>
+                <span class="ne-text">सम्पर्क सहयोग</span>
+            </h5>
+            <div class="contact-bar">
+                <a href="tel:+9779811144402" class="text-decoration-none contact-item">
+                    <i class="bi bi-telephone-fill"></i>
+                    <span class="en-text">Call Us</span><span class="ne-text">कल गर्नुहोस्</span>
+                </a>
+                <a href="mailto:info@ektamultipurposecoop.com.np" class="text-decoration-none contact-item">
+                    <i class="bi bi-envelope-at-fill"></i>
+                    <span class="en-text">Email</span><span class="ne-text">इमेल</span>
+                </a>
+                <div class="contact-item">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span class="en-text">Prasauni, Bara</span><span class="ne-text">प्रसौनी, बारा</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        let currentLang = 'en';
+
+        function toggleLang() {
+            currentLang = currentLang === 'en' ? 'ne' : 'en';
+            updateDisplay();
+        }
+
+        function updateDisplay() {
+            const enEls = document.querySelectorAll('.en-text');
+            const neEls = document.querySelectorAll('.ne-text');
+
+            if (currentLang === 'en') {
+                enEls.forEach(el => el.style.display = 'inline');
+                neEls.forEach(el => el.style.display = 'none');
+            } else {
+                enEls.forEach(el => el.style.display = 'none');
+                neEls.forEach(el => el.style.display = 'inline');
+            }
+        }
+
+        // Auto-refresh when back online
+        window.addEventListener('online', () => {
+            window.location.reload();
+        });
+
+        // Initialize display
+        updateDisplay();
+    </script>
+</body>
+
+</html>

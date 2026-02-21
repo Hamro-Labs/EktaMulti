@@ -1,0 +1,122 @@
+/* Vision Page Styles */
+
+.vision-header {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.vision-header-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.vision-header-desc {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.vision-statement-section {
+    padding: 4rem 0;
+    background: var(--white);
+}
+
+.vision-content-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.vision-icon-main {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+}
+
+.vision-title {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 2rem;
+}
+
+.vision-quote {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: var(--text-dark);
+    margin-bottom: 3rem;
+}
+
+.vision-components-section {
+    padding: 4rem 0;
+    background: var(--bg-light);
+}
+
+.section-title-center {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 3rem;
+}
+
+.vision-component-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+}
+
+.vision-card {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    text-align: center;
+}
+
+.vision-card-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.vision-card-title {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.vision-card-text {
+    color: var(--text-medium);
+    line-height: 1.6;
+}
+
+.future-goals-section {
+    padding: 4rem 0;
+    background: var(--white);
+}
+
+.goals-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.goals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.goal-card {
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary);
+}
+
+.goal-title {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.goal-desc {
+    color: var(--text-medium);
+}

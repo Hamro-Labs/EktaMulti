@@ -1,0 +1,188 @@
+/* Loans Page Styles */
+
+.loans-header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.loans-header-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.loans-header-desc {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.loans-nav-section {
+    padding: 2rem 0;
+    background: var(--bg-accent);
+}
+
+.loans-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.loans-nav-item {
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.loans-nav-item.active {
+    background: var(--primary);
+    color: white;
+}
+
+.loans-nav-item.inactive {
+    background: var(--white);
+    color: var(--text-dark);
+}
+
+.loans-nav-item.inactive:hover {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.loan-detail-section {
+    padding: 4rem 0;
+    background: var(--bg-accent);
+    color: white;
+}
+
+.loan-detail-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.loan-icon-wrapper {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+    color: var(--secondary);
+}
+
+.loan-title {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.loan-desc {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 3rem;
+}
+
+.loan-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.loan-feature-card {
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.loan-feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.loan-feature-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--secondary);
+}
+
+.loan-feature-title {
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.loan-feature-text {
+    color: var(--text-medium);
+}
+
+.loan-requirements-card {
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-dark) 100%);
+    color: white;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.requirements-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.requirements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.requirements-list {
+    list-style: none;
+    padding: 0;
+}
+
+.requirements-list li {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.requirements-list li i {
+    margin-right: 1rem;
+    color: white;
+}
+
+.cta-section {
+    padding: 4rem 0;
+    background: var(--bg-accent);
+    text-align: center;
+    color: white;
+}
+
+.cta-title {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.cta-text {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+}
+
+.cta-btn {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.cta-btn:hover {
+    transform: scale(1.05);
+}

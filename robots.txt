@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config.php
+Disallow: /functions.php
+
+Sitemap: https://ektamultipurposecoop.com.np/sitemap.xml
